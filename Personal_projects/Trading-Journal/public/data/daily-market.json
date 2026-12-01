@@ -1,180 +1,148 @@
 {
-  "updated_at": "2026-11-29T08:20:12+05:30",
-  "market_date": "2026-11-30",
-  "market_summary": "Weekend pre-market brief for Monday 30 November 2026; information cutoff 08:20 IST on Sunday 29 November. Indian cash equities are closed over the weekend, so all index and currency references are Friday 27 November closes, not live quotes. Nifty 50 closed at 25,607.20 (-1.07%) and Sensex at 83,339.26 (-1.17%); Reuters reported both benchmarks lost about 0.7% over the week after a four-week rally. Sector context: 12 of 16 major sectors fell over the week; financials lost 1.9% and metals 3.2%, while IT gained 4.6% (weekly, not Friday-only moves). Friday provisional cash flows showed FII/FPI net buying of ₹1,634.33 crore and DII net selling of ₹556.42 crore. Global context: US equities rallied in Friday's shortened post-Thanksgiving session; Brent settled at US$95.44/bbl, down 1.2% on Friday but up about 3% for the week, while USD/INR closed at ₹92.99. OPEC+ has a ministerial meeting scheduled for 29 November to decide its 2027 production framework; no final decision was verified by this cutoff. Monday's key domestic data event is the MoSPI press conference for Q2 FY2026-27 GDP, October IIP and September ISP at 16:30 IST. The latest recorded holdings snapshot available to this run is dated 12 November; no new issuer-specific filing for the recorded direct-equity holdings was verified in the 27–29 November review window. No live GIFT Nifty or Sunday spot price is asserted. Verified facts and interpretation are separated within each item; this is not financial advice and no outcome is guaranteed.",
+  "updated_at": "2026-12-01T13:00:00+05:30",
+  "market_date": "2026-12-01",
+  "market_summary": "Indian equities are softer in Tuesday's session after Monday's sharp month-start rally. Verified Monday 30 November closes: Nifty 50 26,150.55 (+2.12%) and Sensex 85,021.02 (+2.02%), both near 11-month highs. Reuters' latest reviewed intraday snapshot at 09:55 IST on 1 December showed Nifty 25,972.05 (-0.68%) and Sensex 84,618.15 (-0.47%); 15 of 16 major sectors were lower, while small-caps outperformed and mid-caps slipped. These are time-stamped snapshots, not live 13:00 quotes. India's Q2 FY2026-27 real GDP grew 7.9% year-on-year, above the RBI's 7.2% projection, with nominal GDP growth of 12.5%. Provisional 30 November cash flows showed FII/FPI net buying of ₹6,305.37 crore and DII net selling of ₹2,305.55 crore. Brent was around US$92/bbl in Reuters' morning report after rising 1.8%; USD/INR opened around ₹92.04 against the previous close of ₹92.30. The RBI MPC meets 2–4 December, with its decision due Friday. Fresh primary exchange disclosures include Maruti Suzuki's November sales, Coal India's provisional production/offtake and NCLT approval of Ramco Windfarms' amalgamation into Ramco Cements. Latest index levels cited here are the 09:55 IST Reuters snapshot; no unverified live quote is presented. Facts and interpretation are distinguished in each item; no guaranteed calls or financial advice.",
   "global_cues": [
     {
-      "title": "US equities rallied in the shortened post-Thanksgiving session",
-      "detail": "Verified fact: on Friday 27 November, the S&P 500 rose 1.6% to 7,297.49, the Dow gained 1.2% to 50,774.94 and the Nasdaq advanced 2.3% to 24,129.50. The S&P 500 gained 5.6% for the week, its strongest weekly performance since April 2025. Interpretation: the late-week rebound is a supportive external sentiment cue, but the session was shortened and does not remove volatility risk in technology shares.",
-      "source": "Associated Press, 27 November 2026",
-      "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2"
+      "title": "US equities finished higher overnight, led by Nasdaq",
+      "detail": "Fact: Business Standard's 1 December market wrap reported the Dow up 0.1%, S&P 500 up 0.64% and Nasdaq Composite up 1.45% in the preceding US session. Interpretation: the tech-led rebound is a mixed-to-supportive external cue, but does not negate the domestic session's broad sector weakness.",
+      "source": "Business Standard, 1 December 2026, 08:01 IST",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
     },
     {
-      "title": "Brent eased on Friday but recorded its first weekly gain in November",
-      "detail": "Verified settlement: Brent futures fell 1.2% to US$95.44/bbl on Friday and gained about 3% over the week; WTI settled at US$83.08/bbl. Reuters linked supply concerns to tanker attacks in the Strait of Hormuz and disruption at Saudi energy infrastructure. Interpretation: crude remains an important India import-cost, inflation and currency risk even after Friday's pullback.",
-      "source": "Reuters, 27 November 2026",
-      "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/"
+      "title": "Asian markets were mixed as investors watched Nvidia and oil",
+      "detail": "Fact: early Tuesday reports described gains in South Korea and mixed trading in Japan and Hong Kong; Nvidia CEO Jensen Huang's scheduled US government testimony was in focus. Interpretation: AI/technology sentiment and geopolitical energy supply risk remain potential volatility drivers.",
+      "source": "Business Standard, 1 December 2026, 08:01 IST",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
     },
     {
-      "title": "OPEC+ ministers are scheduled to discuss the 2027 production framework on 29 November",
-      "detail": "Verified fact: OPEC's published meeting schedule lists the 42nd OPEC and non-OPEC Ministerial Meeting for 29 November 2026. Reuters reported that members were expected to decide the 2027 output policy, with a production-capacity review and differing national quota positions in focus. No final meeting decision was verified as of 08:20 IST on 29 November. Interpretation: any output guidance or fresh supply disruption could move crude and affect India's import bill.",
-      "source": "OPEC, 7 June 2026; Reuters, 25 November 2026",
-      "url": "https://www.opec.org/pr-detail/605-7-june-2026.html"
+      "title": "Brent crude rose as Middle East supply risks remained in focus",
+      "detail": "Fact: Reuters reported Brent futures up 1.8% at about US$92/bbl in its 1 December morning snapshot, after a roughly 19% decline during November. Reuters cited tanker attacks in the Strait of Hormuz and strikes on Saudi energy facilities and ports. Interpretation: renewed oil strength is a risk for India's import bill, inflation and the rupee.",
+      "source": "Reuters, 1 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+    },
+    {
+      "title": "RBI policy decision is the key near-term global/domestic rates event",
+      "detail": "Fact: the RBI Monetary Policy Committee meeting is scheduled for 2–4 December, with its decision due Friday; Reuters' economist poll indicated expectations for a 25-basis-point increase. Interpretation: rate-sensitive banks, NBFCs, real estate and bond yields may react to the decision and guidance.",
+      "source": "Reuters, 1 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
     }
   ],
   "sections": {
     "intraday": [
       {
-        "ticker": "CGCL",
-        "company": "Capri Global Capital Limited",
-        "headline": "Revised board-outcome filing corrects the completion timeline for a ₹200 crore housing-finance subsidiary investment",
-        "published_at": "2026-11-29T01:15:17+05:30",
-        "what_changed": "Verified fact: a revised Regulation 30/51 filing clarifies that the indicative completion timeline for the further ₹200 crore investment in wholly owned Capri Global Housing Finance Limited is prior to 31 March 2027, not 31 March 2026. The underlying board approval was made on 28 November; the company said the other disclosures remain unchanged.",
-        "why_it_matters": "Interpretation: the capital infusion is intended to support the housing-finance subsidiary's working-capital needs, expansion and general corporate purposes. It is an intra-group capital allocation, not an immediate earnings uplift or a third-party acquisition.",
+        "ticker": "MARUTI",
+        "company": "Maruti Suzuki India Limited",
+        "headline": "November 2026 total sales rise to 235,478 units",
+        "published_at": "2026-12-01T12:29:19+05:30",
+        "what_changed": "Verified fact: the company reported November total sales of 235,478 units versus 229,021 a year earlier. Domestic sales including OEM sales were 200,159 units and exports were 35,319 units. The disclosure was filed with NSE/BSE on 1 December; the attached company release is dated 1 December.",
+        "why_it_matters": "Interpretation: the year-on-year increase in total sales and domestic passenger-vehicle volumes provides a positive monthly demand datapoint for the auto sector.",
+        "bias": "bullish",
+        "confidence": "high",
+        "risk": "Monthly volumes do not establish profitability, product mix, discounts or margin trends; export volumes were lower year-on-year.",
+        "source": "Maruti Suzuki India Limited, company press release filed with NSE/BSE, 1 December 2026",
+        "url": "https://nsearchives.nseindia.com/corporate/MARUTI_01122026122054_STxIntimation_Sales_Nov2026.pdf"
+      },
+      {
+        "ticker": "COALINDIA",
+        "company": "Coal India Limited",
+        "headline": "Provisional November coal production grows 4.7%; offtake rises 8.9%",
+        "published_at": "2026-12-01T12:26:03+05:30",
+        "what_changed": "Verified fact: Coal India's provisional November production was 71.2 million tonnes versus 68.0 million tonnes a year earlier (+4.7%); November offtake was 69.2 million tonnes versus 63.5 million tonnes (+8.9%). April–November cumulative production grew 1.3% and offtake 9.2%.",
+        "why_it_matters": "Interpretation: higher offtake may support dispatch and revenue visibility for the coal producer and indicate demand from power and industrial customers.",
+        "bias": "bullish",
+        "confidence": "high",
+        "risk": "Figures are provisional; realisations, grade mix, costs, inventory and final audited volumes determine earnings impact.",
+        "source": "Coal India Limited, Regulation 30 provisional production and offtake filing to NSE/BSE, 1 December 2026",
+        "url": "https://nsearchives.nseindia.com/corporate/COALINDIA_01122026122237_Production_Nov26.pdf"
+      },
+      {
+        "ticker": "RAMCOCEM",
+        "company": "The Ramco Cements Limited",
+        "headline": "NCLT Chennai approves amalgamation of Ramco Windfarms Limited into Ramco Cements",
+        "published_at": "2026-12-01T12:43:30+05:30",
+        "what_changed": "Verified fact: Ramco Cements disclosed on 1 December that it received the NCLT Chennai order on 30 November; the tribunal pronounced approval of the scheme on 27 November. The appointed date is 1 April 2026. The company says the wind power generated by the transferor is consumed in its cement operations and the merger aligns ownership with consumption.",
+        "why_it_matters": "Interpretation: bringing wind assets directly into the cement company may simplify the group structure and consolidate renewable power operations and associated costs.",
         "bias": "mixed",
         "confidence": "high",
-        "risk": "The proposed transaction is related-party in nature and is subject to Audit Committee approval and an independent valuation. Deployment, asset quality and returns on the additional capital remain key.",
-        "source": "Capri Global Capital Limited, revised company-signed Regulation 30/51 disclosure to NSE and BSE, 29 November 2026",
-        "url": "https://storage.googleapis.com/eqdoc-filings-pdf/ann/7570949.pdf"
-      },
-      {
-        "ticker": "IRCON",
-        "company": "Ircon International Limited",
-        "headline": "NSE and BSE each levied a ₹7.69 lakh fine for Q2 board and committee composition non-compliance",
-        "published_at": "2026-11-28T00:28:16+05:30",
-        "what_changed": "Verified fact: IRCON disclosed that NSE and BSE each levied a fine of ₹7,69,360 including GST for non-compliance with SEBI LODR Regulations 17(1), 18(1) and 19(1)/19(2) for the quarter ended 30 September 2026. The company said the fines have no financial, operational or other activity impact and will be treated as contingent liabilities. It also said a woman independent director joined from 17 August and the Audit and Nomination & Remuneration Committees were reconstituted from that date; the company believes it is eligible to seek waiver.",
-        "why_it_matters": "Interpretation: the cash penalty is modest, but the filing flags a governance-compliance issue. The reported remediation and possible waiver temper the immediate financial impact, but a waiver is not confirmed.",
-        "bias": "mixed",
-        "confidence": "high",
-        "risk": "A waiver is not guaranteed. Further board-composition or disclosure lapses could create additional penalties or governance concerns; the company's explanation does not remove the exchange orders.",
-        "source": "Ircon International Limited, Regulation 30 disclosure to NSE/BSE, 27 November 2026; NSE archive broadcast 28 November 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/IRCON_28112026002816_STXINTIMATIONSigned.pdf"
-      },
-      {
-        "ticker": "TECHM",
-        "company": "Tech Mahindra Limited",
-        "headline": "1:1 bonus share record date and ex-date fall on 30 November",
-        "published_at": "2026-11-23T14:21:23+05:30",
-        "what_changed": "Verified fact: Tech Mahindra fixed Monday 30 November 2026 as the record date for a 1:1 bonus issue. The company stated a deemed allotment date of 1 December and that the bonus shares are expected to be available for trading on 2 December.",
-        "why_it_matters": "Interpretation: this is a mechanical share-count adjustment, not a change in the company's underlying business value. The ex-date and eligibility mechanics matter when reading Monday's adjusted price and volumes.",
-        "bias": "unclear",
-        "confidence": "high",
-        "risk": "The ex-date price adjustment can be mistaken for a fundamental price decline. Eligibility depends on the applicable record-date and settlement rules; the bonus itself does not create economic value by increasing the share count.",
-        "source": "Tech Mahindra Limited, record-date intimation to NSE/BSE, 23 November 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/Apekshakhemka_23112026142123_SE_intimation_record_dateF_S.pdf"
-      },
-      {
-        "ticker": "INTERARCH",
-        "company": "Interarch Building Solutions Limited",
-        "headline": "1:5 face-value split has a 30 November record date and ex-date",
-        "published_at": "2026-10-23T14:30:19+05:30",
-        "what_changed": "Verified fact: the company fixed 30 November 2026 as the record date for subdivision of each ₹10 face-value share into five ₹2 face-value shares. NSE's corporate-action list shows 30 November as the ex-date.",
-        "why_it_matters": "Interpretation: the split changes denomination and share count, not the intrinsic value of the holding. Liquidity and price-adjustment effects may affect Monday's trading presentation.",
-        "bias": "unclear",
-        "confidence": "high",
-        "risk": "A split is not a fundamental catalyst by itself. Price and volume comparisons must account for the 1:5 adjustment and applicable settlement eligibility.",
-        "source": "Interarch Building Solutions Limited record-date disclosure; NSE corporate-actions list",
-        "url": "https://www.nseindia.com/companies-listing/corporate-filings-application"
+        "risk": "Implementation remains subject to the scheme's terms and statutory processes; the financial benefit depends on actual power costs, operating performance and accounting treatment.",
+        "source": "The Ramco Cements Limited, Regulation 30 disclosure and enclosed NCLT Chennai order, 1 December 2026",
+        "url": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_01122026124255_secom.pdf"
       }
     ],
     "swing": [
       {
-        "ticker": "KEC",
-        "company": "KEC International Limited",
-        "headline": "Wins ₹1,407 crore of new orders across transmission, railways and cables",
-        "published_at": "2026-11-28T07:01:00+05:30",
-        "what_changed": "Verified fact: KEC announced new orders worth ₹1,407 crore across Transmission & Distribution, Transportation and Cables & Conductors. The disclosed scope includes substations in Africa, a 765 kV transmission line in India, railway track-doubling work and cable/conductor orders. The company stated that year-to-date order intake had reached about ₹15,000 crore.",
-        "why_it_matters": "Interpretation: the wins add to order intake and can improve medium-term revenue visibility across multiple businesses. Order value is not immediate revenue, and the filing does not establish the margin or execution schedule for each contract.",
-        "bias": "bullish",
-        "confidence": "medium",
-        "risk": "Execution, working-capital requirements, project timing and margins determine conversion of orders into earnings. Client-level values and detailed completion schedules were not provided in the reviewed summary.",
-        "source": "KEC International Limited, official stock-exchange intimations page, press release dated 28 November 2026",
-        "url": "https://www.kecrpg.com/stock-exchange-intimations"
-      },
-      {
-        "ticker": "SWELECTES",
-        "company": "SWELECT Energy Systems Limited",
-        "headline": "Approves up to ₹9.27 crore additional investment for an 11 MWp Kerala solar project",
-        "published_at": "2026-11-28T22:48:53+05:30",
-        "what_changed": "Verified fact: the Investment Committee approved an additional investment of up to ₹9,27,22,998 in wholly owned GNU Solar Assetco Two Private Limited through equity subscription, including conversion of an existing loan into equity. The investee plans an up-to-11 MWp DC solar plant under a group-captive scheme in Kerala. After allotment to the other group-captive investors, SWELECT expects its stake to reduce from 100% to 73.85%.",
-        "why_it_matters": "Interpretation: the project can add renewable-energy capacity and potential consolidated turnover, but the investee is pre-revenue and the ownership percentage will reduce after the other investors subscribe.",
-        "bias": "mixed",
-        "confidence": "high",
-        "risk": "The filing describes a related-party transaction at arm's length. Project commissioning, funding, group-captive investor allotments and the investee's ability to generate revenue remain execution risks.",
-        "source": "SWELECT Energy Systems Limited, NSE Regulation 30 acquisition/investment filing, 28 November 2026",
-        "url": "https://nsearchives.nseindia.in/corporate/SWELECTES_28112026224853_SE_furthacqui_GNU_Solar_finalsigned.pdf"
-      },
-      {
-        "ticker": "MUFIN",
-        "company": "Mufin Green Finance Limited",
-        "headline": "Acuité assigns or upgrades A/Stable ratings across selected bank-loan and NCD facilities",
-        "published_at": "2026-11-28T00:35:02+05:30",
-        "what_changed": "Verified fact: the company informed NSE/BSE that Acuité assigned A/Stable to ₹300 crore of short-term bank loans and upgraded ₹750 crore of short-term bank loans. The filing also lists A/Stable assignment or upgrade actions across multiple NCD facilities, including a new ₹500 crore long-term NCD rating; proposed bonds of ₹85 crore and bonds of ₹15 crore are shown as withdrawn.",
-        "why_it_matters": "Interpretation: stronger ratings on parts of the borrowing programme may support lender confidence and funding access. The filing does not quantify any immediate change in borrowing cost, profitability or asset quality, so the equity impact is not automatic.",
-        "bias": "bullish",
-        "confidence": "high",
-        "risk": "Credit ratings are opinions, not guarantees, and remain subject to surveillance and revision. The filing includes both new assignments and upgrades; it should not be read as an across-the-board upgrade of every facility.",
-        "source": "Mufin Green Finance Limited, Regulation 30/51 credit-rating disclosure to NSE/BSE, 28 November 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/MUFIN_28112026003502_Credit_Rating_Intimation_Signed.pdf"
-      },
-      {
-        "ticker": "PAISALO",
-        "company": "Paisalo Digital Limited",
-        "headline": "Committee approves Tranche II prospectus for a secured NCD issue of up to ₹200 crore",
-        "published_at": "2026-11-28T00:34:00+05:30",
-        "what_changed": "Verified fact: the Operations and Finance Committee approved the Tranche II prospectus on 27 November for up to 20,00,000 secured, rated, listed, redeemable NCDs of ₹1,000 each, aggregating up to ₹200 crore including an oversubscription option. The issue is scheduled to open on 2 December and close on 15 December 2026. The filing describes five series with stated annual coupons from 9.25% to 10.47%; the NCDs are proposed to be listed on BSE and secured by an exclusive charge on loan receivables with at least 1.10x security cover.",
-        "why_it_matters": "Interpretation: the issue adds a funding avenue for the lender and may support loan-book financing, but it also adds debt and an associated interest obligation. For equity holders, the net effect depends on deployment returns, funding cost and asset quality.",
-        "bias": "mixed",
-        "confidence": "high",
-        "risk": "Subscription, effective funding cost, collateral coverage and the performance of loan receivables remain relevant. Prospectus approval is not evidence that the full issue has been subscribed or allotted.",
-        "source": "Paisalo Digital Limited, Tranche II prospectus approval disclosure to NSE/BSE, 28 November 2026; listed in NSE latest corporate announcements",
-        "url": "https://betanseapi.nseindia.com/companies-listing/corporate-filings-application"
+        "ticker": "TINV",
+        "company": "Tata Investment Corporation Limited",
+        "headline": "Shares in focus after reports of a possible Tata Sons listing plan",
+        "published_at": "2026-12-01T02:34:00+00:00",
+        "what_changed": "Verified reporting only: Reuters said Tata Investment Corporation and Tata Chemicals rose sharply in early trade amid reports that Tata Sons' board would submit a listing plan to the RBI. This item is based on media reports; no primary Tata Sons filing confirming a listing decision was verified in this review.",
+        "why_it_matters": "Interpretation: any eventual listing or restructuring of Tata Sons could affect valuation expectations for listed Tata holding-company exposures, but the reported plan remains unconfirmed by a primary disclosure.",
+        "bias": "unclear",
+        "confidence": "low",
+        "risk": "High headline and confirmation risk; do not treat the reported listing plan as an approved or completed transaction.",
+        "source": "Reuters, 1 December 2026, 02:34 UTC",
+        "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
       }
     ],
-    "investing": []
+    "investing": [
+      {
+        "ticker": "RAMCOCEM",
+        "company": "The Ramco Cements Limited",
+        "headline": "Windfarm subsidiary merger approved by NCLT",
+        "published_at": "2026-12-01T12:43:30+05:30",
+        "what_changed": "Verified fact: NCLT Chennai approved the amalgamation of Ramco Windfarms Limited into Ramco Cements, with appointed date 1 April 2026. The tribunal order records the company's rationale of aligning wind generation assets with cement power consumption and reducing separate-company administration.",
+        "why_it_matters": "Interpretation: the transaction may simplify operations and consolidate renewable power assets over the long term; it is not evidence of an immediate earnings step-change.",
+        "bias": "mixed",
+        "confidence": "high",
+        "risk": "Scheme implementation, statutory compliance, actual energy savings and accounting impact need monitoring.",
+        "source": "The Ramco Cements Limited, NSE/BSE disclosure with NCLT order, 1 December 2026",
+        "url": "https://nsearchives.nseindia.com/corporate/RAMCOCEM_01122026124255_secom.pdf"
+      }
+    ]
   },
   "macro": [
     {
+      "name": "Nifty 50 and Sensex",
+      "value": "30 Nov close: Nifty 50 26,150.55 (+2.12%); Sensex 85,021.02 (+2.02%). Reuters 1 Dec 09:55 IST snapshot: Nifty 25,972.05 (-0.68%); Sensex 84,618.15 (-0.47%).",
+      "context": "Monday's close marked the strongest monthly gain in over six years for both benchmarks. Tuesday's Reuters snapshot showed a pullback, with 15 of 16 major sectors lower; small-caps were up 0.8% and mid-caps down 0.2%. Intraday levels are explicitly time-stamped and are not live 13:00 quotes.",
+      "source": "Reuters, 1 December 2026, 09:55 IST",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+    },
+    {
       "name": "FII/FPI and DII cash-market flows",
-      "value": "FII/FPI net +₹1,634.33 crore; DII net -₹556.42 crore",
-      "context": "Verified fact: 27 November 2026 provisional cash-market figures. Foreign institutions were net buyers and domestic institutions net sellers. These are provisional exchange figures and may be revised. Interpretation: foreign buying provided a partial offset to Friday's index decline, but the daily flow did not prevent benchmark weakness.",
-      "source": "Financial Express, 28 November 2026, citing NSE provisional figures",
-      "url": "https://www.financialexpress.com/market/fiis-net-buy-rs-1634-cr-on-friday-why-did-markets-fall-even-as-nov-haul-tops-rs-1-20l-cr-4395580/"
+      "value": "30 November provisional: FII/FPI net +₹6,305.37 crore; DII net -₹2,305.55 crore.",
+      "context": "Provisional cash-market figures reported for Monday 30 November. Interpretation: foreign buying exceeded domestic institutional selling on the day, but one session's flow does not determine the market trend.",
+      "source": "Pivoq, NSE provisional cash-market flow series, updated 1 December 2026",
+      "url": "https://pivoq.in/market/fii-dii"
+    },
+    {
+      "name": "India Q2 FY2026-27 GDP",
+      "value": "Real GDP growth 7.9% year-on-year; nominal GDP growth 12.5%; real GVA growth 7.8%.",
+      "context": "Official MoSPI estimates released 30 November at 16:00 IST. Real GDP for Q2 was estimated at ₹81.39 lakh crore. Growth was driven mainly by secondary and tertiary sectors. Interpretation: the stronger-than-expected print supports the domestic growth narrative but may influence RBI rate expectations.",
+      "source": "Ministry of Statistics and Programme Implementation / Press Information Bureau, 30 November 2026, 16:00 IST",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3"
     },
     {
       "name": "USD/INR",
-      "value": "₹92.99 per US dollar at Friday 27 November close",
-      "context": "Verified fact: Reuters reported the rupee closed 0.6% weaker on the day and 0.3% weaker for the week. Interpretation: a weaker rupee alongside higher crude can increase imported-cost pressure; the close is a Friday reference, not a live weekend quote.",
-      "source": "Reuters, 27 November 2026",
-      "url": "https://www.reuters.com/world/india/rupee-rally-faces-oil-test-inflows-positive-sentiment-provide-cushion-2026-11-27/"
+      "value": "Rupee opened around ₹92.04 per US dollar on 1 December versus previous close around ₹92.30.",
+      "context": "Opening levels reported by NDTV Profit at 09:18 IST. No later spot quote is asserted. Interpretation: a stronger opening rupee offers some near-term relief for importers, though crude and global dollar moves remain relevant.",
+      "source": "NDTV Profit, 1 December 2026, 09:18 IST",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-opens-120-points-lower-nifty-at-26-032-95-tech-mahindra-top-loser-12399626"
     },
     {
       "name": "Brent crude",
-      "value": "US$95.44 per barrel at Friday settlement; -1.2% on the day and about +3% for the week",
-      "context": "Verified settlement data. Supply concerns were linked to tanker attacks in the Strait of Hormuz and disruption at Saudi energy infrastructure. This is a Friday settlement reference, not a live weekend quote. Interpretation: elevated crude remains a macro headwind for India's import bill, inflation and currency.",
-      "source": "Reuters, 27 November 2026",
-      "url": "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/"
-    },
-    {
-      "name": "India Q2 FY2026-27 GDP, October IIP and September ISP",
-      "value": "MoSPI press conference scheduled for Monday 30 November 2026 at 16:30 IST",
-      "context": "Verified fact: PIB's 27 November media invitation lists the release of Q2 FY2026-27 GDP estimates, October 2026 IIP and September 2026 ISP at the National Media Centre. No new GDP or October IIP result was verified as published by the 08:20 IST cutoff. Interpretation: the data are a key domestic macro event after Monday's market close.",
-      "source": "Press Information Bureau / Ministry of Statistics and Programme Implementation, 27 November 2026",
-      "url": "https://www.pib.gov.in/MediaInvitationShare.aspx?InvitationID=159438&lang=2&reg=48"
-    },
-    {
-      "name": "India IIP",
-      "value": "September 2026 industrial production growth: 6.7% year over year",
-      "context": "Verified fact: this is the latest published MoSPI quick estimate available at the cutoff; manufacturing grew 7.6%, electricity and gas supply 11.2%, while mining and quarrying contracted 6.2%. October IIP is scheduled for release on 30 November. September figures are quick estimates and subject to revision.",
-      "source": "MoSPI / National Statistics Office, IIP press release dated 28 October 2026",
-      "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1793182514284_e9b71fc1-c565-480f-81c2-91618ea42c2f_IIP_Press_Release_September_2026.pdf"
+      "value": "About US$92 per barrel, up 1.8% in Reuters' 1 December morning snapshot.",
+      "context": "Brent rebounded after a roughly 19% decline in November. Reuters cited Middle East supply risks, including tanker attacks in the Strait of Hormuz and strikes on Saudi energy infrastructure. Interpretation: higher crude can pressure India's trade balance, inflation and oil-sensitive sectors.",
+      "source": "Reuters, 1 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
     },
     {
       "name": "RBI Monetary Policy Committee",
-      "value": "Next scheduled meeting: 2-4 December 2026; current policy repo rate 5.50%",
-      "context": "Verified fact: RBI's October 2026 policy resolution raised the repo rate by 25 basis points to 5.50% and changed the stance to calibrated tightening; the next meeting is scheduled for 2-4 December. Interpretation: the decision is a near-term rates and liquidity event for banks, NBFCs, bond yields and rate-sensitive sectors.",
-      "source": "Reserve Bank of India, October 2026 MPC resolution and schedule",
-      "url": "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/Home.aspx/BS_ViewBulletin.aspx?Id=24511"
+      "value": "Meeting scheduled 2–4 December 2026; policy decision due Friday 4 December.",
+      "context": "Reuters reported economists expect a 25-basis-point rate increase. This is a survey expectation, not an RBI decision. Interpretation: rate-sensitive sectors may remain volatile into the announcement.",
+      "source": "Reuters, 1 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
     }
   ],
   "no_material_updates": false
