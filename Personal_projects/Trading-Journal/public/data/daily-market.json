@@ -1,148 +1,181 @@
 {
-  "updated_at": "2026-12-01T13:00:00+05:30",
-  "market_date": "2026-12-01",
-  "market_summary": "Indian equities are softer in Tuesday's session after Monday's sharp month-start rally. Verified Monday 30 November closes: Nifty 50 26,150.55 (+2.12%) and Sensex 85,021.02 (+2.02%), both near 11-month highs. Reuters' latest reviewed intraday snapshot at 09:55 IST on 1 December showed Nifty 25,972.05 (-0.68%) and Sensex 84,618.15 (-0.47%); 15 of 16 major sectors were lower, while small-caps outperformed and mid-caps slipped. These are time-stamped snapshots, not live 13:00 quotes. India's Q2 FY2026-27 real GDP grew 7.9% year-on-year, above the RBI's 7.2% projection, with nominal GDP growth of 12.5%. Provisional 30 November cash flows showed FII/FPI net buying of ₹6,305.37 crore and DII net selling of ₹2,305.55 crore. Brent was around US$92/bbl in Reuters' morning report after rising 1.8%; USD/INR opened around ₹92.04 against the previous close of ₹92.30. The RBI MPC meets 2–4 December, with its decision due Friday. Fresh primary exchange disclosures include Maruti Suzuki's November sales, Coal India's provisional production/offtake and NCLT approval of Ramco Windfarms' amalgamation into Ramco Cements. Latest index levels cited here are the 09:55 IST Reuters snapshot; no unverified live quote is presented. Facts and interpretation are distinguished in each item; no guaranteed calls or financial advice.",
+  "updated_at": "2026-12-02T08:44:38+05:30",
+  "market_date": "2026-12-02",
+  "market_summary": "At the 1 December 2026 close, the Nifty 50 fell 0.98% to 25,893.25 and the Sensex fell 0.63% to 84,483.08 as investors booked profits after November's strong rally. Fifteen of 16 major sectors declined; autos fell 2.0%, financials 0.8% and IT 0.5%, while small-caps rose 0.8% and mid-caps slipped 0.4%. Provisional 1 December cash-market flows showed FPI net buying of ₹604 crore and DII net selling of ₹119 crore. At 07:58 IST on 2 December, GIFT Nifty was 25,879, pointing to a muted start. Overnight cues are mixed: US indices finished higher, and Asian technology markets advanced, but the dollar and US yields strengthened; Brent was near US$95/bbl. Reuters reported the rupee had settled at ₹92.50/USD and was expected to open at ₹92.55–₹92.60 after the RBI partially eased emergency FX support by asking state-run oil refiners to source half their dollar needs in the market. The RBI MPC decision is due Friday, 4 December. Material after-close disclosures include Tata Steel's revised APL Apollo transaction, Tata Consumer's partial tax-appeal relief, CESC's 215 MW renewable-power award and NMDC's November operating data; Hero MotoCorp's November dispatch release also came after the 1 December close. Portfolio cross-check: M&M and SBIN are the recorded watchlist names. M&M's November tractor update was filed before the 1 December close and is carried as context, not as a new overnight catalyst; no fresh material SBIN-specific disclosure was identified. All market snapshots are time-stamped; no live quote is implied.",
   "global_cues": [
     {
-      "title": "US equities finished higher overnight, led by Nasdaq",
-      "detail": "Fact: Business Standard's 1 December market wrap reported the Dow up 0.1%, S&P 500 up 0.64% and Nasdaq Composite up 1.45% in the preceding US session. Interpretation: the tech-led rebound is a mixed-to-supportive external cue, but does not negate the domestic session's broad sector weakness.",
-      "source": "Business Standard, 1 December 2026, 08:01 IST",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+      "title": "Wall Street finished higher as AI-linked shares recovered",
+      "detail": "Fact: the 1 December US session ended with the S&P 500 up 0.81% at 7,404.20, the Nasdaq up 1.31% at 24,800.05 and the Dow up 0.22% at 50,935.33. The Philadelphia semiconductor index rose 4.7%. Interpretation: the tech-led rebound is supportive for global risk appetite, although US yields and rate expectations remain a counterweight.",
+      "source": "Reuters, 1 December 2026 (US session close)",
+      "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
     },
     {
-      "title": "Asian markets were mixed as investors watched Nvidia and oil",
-      "detail": "Fact: early Tuesday reports described gains in South Korea and mixed trading in Japan and Hong Kong; Nvidia CEO Jensen Huang's scheduled US government testimony was in focus. Interpretation: AI/technology sentiment and geopolitical energy supply risk remain potential volatility drivers.",
-      "source": "Business Standard, 1 December 2026, 08:01 IST",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+      "title": "Asian equities advanced early Wednesday, led by technology markets",
+      "detail": "Fact: at the time of Reuters' 2 December 02:53 UTC report, the Kospi was up more than 3%, Taiwan's benchmark 2.3%, the Nikkei 2.25% and MSCI Asia-Pacific ex-Japan 1.1%; the Hang Seng was down 1.1% and the CSI300 0.15%. US futures had turned slightly lower. Interpretation: the regional signal was positive but uneven, with AI sentiment competing against higher yields and a firmer dollar.",
+      "source": "Reuters, 2 December 2026, 02:53 UTC (08:23 IST)",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
     },
     {
-      "title": "Brent crude rose as Middle East supply risks remained in focus",
-      "detail": "Fact: Reuters reported Brent futures up 1.8% at about US$92/bbl in its 1 December morning snapshot, after a roughly 19% decline during November. Reuters cited tanker attacks in the Strait of Hormuz and strikes on Saudi energy facilities and ports. Interpretation: renewed oil strength is a risk for India's import bill, inflation and the rupee.",
-      "source": "Reuters, 1 December 2026",
-      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+      "title": "Dollar and US yields firmed as markets priced a more hawkish Fed path",
+      "detail": "Fact: Reuters reported the dollar near a 21-month high after stronger US job-openings and manufacturing data; markets were pricing about a 12% chance of a 50-basis-point Fed increase later in December. US Treasury yields also rose. Interpretation: firmer US rates can reduce the relative appeal of emerging-market assets and add pressure to the rupee and foreign portfolio flows.",
+      "source": "Reuters, 2 December 2026, 02:53 UTC (08:23 IST)",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
     },
     {
-      "title": "RBI policy decision is the key near-term global/domestic rates event",
-      "detail": "Fact: the RBI Monetary Policy Committee meeting is scheduled for 2–4 December, with its decision due Friday; Reuters' economist poll indicated expectations for a 25-basis-point increase. Interpretation: rate-sensitive banks, NBFCs, real estate and bond yields may react to the decision and guidance.",
-      "source": "Reuters, 1 December 2026",
-      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+      "title": "Oil rose after reported shipping attacks in the Strait of Hormuz",
+      "detail": "Fact: Brent futures were up 0.15% at US$94.93/bbl and US crude up 0.14% at US$86.53/bbl in Reuters' 2 December 02:53 UTC snapshot. Interpretation: a sustained rise in crude would be adverse for India's import bill, inflation expectations and oil-sensitive sectors.",
+      "source": "Reuters, 2 December 2026, 02:53 UTC (08:23 IST)",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+    },
+    {
+      "title": "Rupee outlook softened after partial easing of RBI FX support measures",
+      "detail": "Fact: Reuters said the rupee settled at ₹92.50/USD on 1 December and was expected to open at ₹92.55–₹92.60 on 2 December. It reported that the RBI had asked state-run oil refiners to resume sourcing half of their US-dollar needs from the FX market, partially reversing an emergency support measure. Interpretation: the change may temper near-term rupee strength while the dollar remains firm.",
+      "source": "Reuters, 2 December 2026, 02:46 UTC (08:16 IST)",
+      "url": "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/"
     }
   ],
   "sections": {
     "intraday": [
       {
-        "ticker": "MARUTI",
-        "company": "Maruti Suzuki India Limited",
-        "headline": "November 2026 total sales rise to 235,478 units",
-        "published_at": "2026-12-01T12:29:19+05:30",
-        "what_changed": "Verified fact: the company reported November total sales of 235,478 units versus 229,021 a year earlier. Domestic sales including OEM sales were 200,159 units and exports were 35,319 units. The disclosure was filed with NSE/BSE on 1 December; the attached company release is dated 1 December.",
-        "why_it_matters": "Interpretation: the year-on-year increase in total sales and domestic passenger-vehicle volumes provides a positive monthly demand datapoint for the auto sector.",
-        "bias": "bullish",
-        "confidence": "high",
-        "risk": "Monthly volumes do not establish profitability, product mix, discounts or margin trends; export volumes were lower year-on-year.",
-        "source": "Maruti Suzuki India Limited, company press release filed with NSE/BSE, 1 December 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/MARUTI_01122026122054_STxIntimation_Sales_Nov2026.pdf"
-      },
-      {
-        "ticker": "COALINDIA",
-        "company": "Coal India Limited",
-        "headline": "Provisional November coal production grows 4.7%; offtake rises 8.9%",
-        "published_at": "2026-12-01T12:26:03+05:30",
-        "what_changed": "Verified fact: Coal India's provisional November production was 71.2 million tonnes versus 68.0 million tonnes a year earlier (+4.7%); November offtake was 69.2 million tonnes versus 63.5 million tonnes (+8.9%). April–November cumulative production grew 1.3% and offtake 9.2%.",
-        "why_it_matters": "Interpretation: higher offtake may support dispatch and revenue visibility for the coal producer and indicate demand from power and industrial customers.",
-        "bias": "bullish",
-        "confidence": "high",
-        "risk": "Figures are provisional; realisations, grade mix, costs, inventory and final audited volumes determine earnings impact.",
-        "source": "Coal India Limited, Regulation 30 provisional production and offtake filing to NSE/BSE, 1 December 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/COALINDIA_01122026122237_Production_Nov26.pdf"
-      },
-      {
-        "ticker": "RAMCOCEM",
-        "company": "The Ramco Cements Limited",
-        "headline": "NCLT Chennai approves amalgamation of Ramco Windfarms Limited into Ramco Cements",
-        "published_at": "2026-12-01T12:43:30+05:30",
-        "what_changed": "Verified fact: Ramco Cements disclosed on 1 December that it received the NCLT Chennai order on 30 November; the tribunal pronounced approval of the scheme on 27 November. The appointed date is 1 April 2026. The company says the wind power generated by the transferor is consumed in its cement operations and the merger aligns ownership with consumption.",
-        "why_it_matters": "Interpretation: bringing wind assets directly into the cement company may simplify the group structure and consolidate renewable power operations and associated costs.",
+        "ticker": "TATASTEEL",
+        "company": "Tata Steel Limited",
+        "headline": "Tata Steel terminates proposed business transfers to APL Apollo but retains the open offer",
+        "published_at": "2026-12-01T17:48:13+05:30",
+        "what_changed": "Verified exchange disclosure: Tata Steel terminated the agreement to sell its 100% stake in Tata Steel Colors for ₹16,300 crore and the business-transfer agreement for its Tubes Business for up to ₹11,700 crore; neither business transfer will proceed under the announced structure. Tata Steel will continue its open offer for up to 26% of APL Apollo at ₹2,301.40 per share and, subject to the stated conditions, acquire a further 6.57% from S Gupta Holding at ₹2,100 per share within 26 weeks after the open-offer closing date. The seller is to retain 9.91% for at least three years after the offer closes.",
+        "why_it_matters": "Interpretation: this is a major reset of the proposed downstream combination. Tata Steel retains the two businesses rather than receiving the proposed sale proceeds, while the APL Apollo stake acquisition and open offer remain live. The revised structure changes the potential capital allocation and control implications for both companies.",
         "bias": "mixed",
         "confidence": "high",
-        "risk": "Implementation remains subject to the scheme's terms and statutory processes; the financial benefit depends on actual power costs, operating performance and accounting treatment.",
-        "source": "The Ramco Cements Limited, Regulation 30 disclosure and enclosed NCLT Chennai order, 1 December 2026",
-        "url": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_01122026124255_secom.pdf"
+        "risk": "The open offer and subsequent stake purchase remain subject to applicable regulatory, statutory and other approvals; any future business combination is uncertain and would require further approvals.",
+        "source": "Tata Steel exchange filing to NSE and BSE, signed 1 December 2026 at 17:48:13 IST",
+        "url": "https://www.tatasteel.com/media/26730/press-release.pdf"
+      },
+      {
+        "ticker": "HEROMOTOCO",
+        "company": "Hero MotoCorp Limited",
+        "headline": "November dispatches fell 7.8% year on year despite stronger VAHAN retail registrations",
+        "published_at": "2026-12-01T16:15:00+05:30",
+        "what_changed": "Verified company release filed with BSE: November dispatches were 557,335 units versus 604,490 a year earlier (-7.8%); domestic dispatches were 529,066 (-7.3%) and exports 28,269 (-16.8%). Motorcycle dispatches fell 9.5%, while scooter dispatches rose 5.8%. Separately, the company reported cumulative festive-period VAHAN registrations of 1,177,885, up 33% year on year, and VIDA VAHAN retail growth of 106% with 12.6% electric two-wheeler market share. Dispatches and retail registrations are different measures.",
+        "why_it_matters": "Interpretation: weaker wholesale dispatches and exports are a near-term volume headwind, while stronger retail registrations and VIDA traction point to a more resilient end-demand and EV mix. The divergence makes inventory and channel trends important to monitor.",
+        "bias": "mixed",
+        "confidence": "high",
+        "risk": "Retail registrations are not equivalent to company dispatches; festive timing, inventory movements and exports can affect monthly comparisons. The release contains no margin or earnings guidance.",
+        "source": "Hero MotoCorp press release filed with BSE, 1 December 2026 at 16:15 IST",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b2db2bf-6fe8-4eb1-aad0-8301157d2583.pdf"
+      },
+      {
+        "ticker": "NMDC",
+        "company": "NMDC Limited",
+        "headline": "November iron-ore production rose 20% and sales increased 8.4%",
+        "published_at": "2026-12-01T18:42:08+05:30",
+        "what_changed": "Verified provisional exchange filing: November production was 6.01 million tonnes versus 5.01 MT a year earlier; sales were 4.52 MT versus 4.17 MT. April-November cumulative production rose to 38.33 MT from 31.48 MT, while cumulative sales were 30.18 MT versus 30.29 MT, down about 0.4%.",
+        "why_it_matters": "Interpretation: the stronger monthly production and sales data are constructive for near-term operating momentum, but the flat cumulative sales figure shows that higher output has not yet translated into stronger year-to-date offtake.",
+        "bias": "mixed",
+        "confidence": "high",
+        "risk": "Volumes are provisional; realisations, product mix, inventory, costs and customer offtake will determine the financial impact.",
+        "source": "NMDC Regulation 30 production and sales filing to NSE/BSE, 1 December 2026 at 18:42:08 IST",
+        "url": "https://nsearchives.nseindia.com/corporate/NMDC_01122026184208_DetailsofProdnSalesNov2026.pdf"
       }
     ],
     "swing": [
       {
-        "ticker": "TINV",
-        "company": "Tata Investment Corporation Limited",
-        "headline": "Shares in focus after reports of a possible Tata Sons listing plan",
-        "published_at": "2026-12-01T02:34:00+00:00",
-        "what_changed": "Verified reporting only: Reuters said Tata Investment Corporation and Tata Chemicals rose sharply in early trade amid reports that Tata Sons' board would submit a listing plan to the RBI. This item is based on media reports; no primary Tata Sons filing confirming a listing decision was verified in this review.",
-        "why_it_matters": "Interpretation: any eventual listing or restructuring of Tata Sons could affect valuation expectations for listed Tata holding-company exposures, but the reported plan remains unconfirmed by a primary disclosure.",
-        "bias": "unclear",
-        "confidence": "low",
-        "risk": "High headline and confirmation risk; do not treat the reported listing plan as an approved or completed transaction.",
-        "source": "Reuters, 1 December 2026, 02:34 UTC",
-        "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+        "ticker": "TATACONSUM",
+        "company": "Tata Consumer Products Limited",
+        "headline": "CIT(A) partly allows AY2022-23 tax appeal covering ₹790.09 crore of claims",
+        "published_at": "2026-12-01T16:36:40+05:30",
+        "what_changed": "Verified exchange filing: the Commissioner of Income-tax (Appeals), by order dated 30 November, partly allowed Tata Consumer's appeal for AY2022-23, including claims for tax depreciation on intangibles, set-off of brought-forward unabsorbed depreciation and Section 80M deduction aggregating ₹790.09 crore. The original assessment had adjustments of ₹792.25 crore and a tax demand of ₹262.09 crore including interest; a revised demand order is still awaited.",
+        "why_it_matters": "Interpretation: the order is favourable on the specified claims and may reduce the disputed tax exposure, but it does not yet establish the final tax liability or cash impact.",
+        "bias": "positive",
+        "confidence": "high",
+        "risk": "The revised demand order is pending and the company is evaluating the appellate order; do not treat the full claims amount as cash savings or a confirmed reversal of the entire demand.",
+        "source": "Tata Consumer Products Regulation 30 filing to NSE/BSE, 1 December 2026 at 16:36:40 IST",
+        "url": "https://nsearchives.nseindia.com/corporate/Sukhvinder_01122026163640_Intimation.pdf"
+      },
+      {
+        "ticker": "M&M",
+        "company": "Mahindra & Mahindra Limited",
+        "headline": "Watchlist carry-forward: November tractor volumes declined while exports grew",
+        "published_at": "2026-12-01T11:16:43+05:30",
+        "what_changed": "Carry-forward context, not a new after-close event: the 1 December pre-close exchange release reported domestic tractor sales of 38,558 units versus 42,273 (-8.8%); total tractor sales were 40,592 (-7.8%) and exports 2,034 (+14.6%). April-November domestic tractor sales were up 0.7% year on year. The company's separate auto release reported total vehicle sales of 105,624, up 14%, with domestic SUVs broadly flat at 56,424 and domestic commercial vehicles up 10%.",
+        "why_it_matters": "Interpretation: the recorded M&M watchlist name has mixed volume signals—healthy overall auto and commercial-vehicle growth but continued weakness in domestic tractors. Management cited lower reservoir levels and slower rabi sowing as farm-demand risks.",
+        "bias": "mixed",
+        "confidence": "high",
+        "risk": "This disclosure preceded the 1 December close and is included only as portfolio context; monthly dispatches do not establish margins or retail sell-through, and tractor demand remains weather- and sowing-sensitive.",
+        "source": "Mahindra & Mahindra exchange intimation and company press releases, 1 December 2026 at 11:16:43 IST",
+        "url": "https://www.mahindra.com/sites/default/files/2026-12/SEIntimationDecember2026PR.pdf"
       }
     ],
     "investing": [
       {
-        "ticker": "RAMCOCEM",
-        "company": "The Ramco Cements Limited",
-        "headline": "Windfarm subsidiary merger approved by NCLT",
-        "published_at": "2026-12-01T12:43:30+05:30",
-        "what_changed": "Verified fact: NCLT Chennai approved the amalgamation of Ramco Windfarms Limited into Ramco Cements, with appointed date 1 April 2026. The tribunal order records the company's rationale of aligning wind generation assets with cement power consumption and reducing separate-company administration.",
-        "why_it_matters": "Interpretation: the transaction may simplify operations and consolidate renewable power assets over the long term; it is not evidence of an immediate earnings step-change.",
-        "bias": "mixed",
-        "confidence": "high",
-        "risk": "Scheme implementation, statutory compliance, actual energy savings and accounting impact need monitoring.",
-        "source": "The Ramco Cements Limited, NSE/BSE disclosure with NCLT order, 1 December 2026",
-        "url": "https://nsearchives.nseindia.com/corporate/RAMCOCEM_01122026124255_secom.pdf"
+        "ticker": "CESC",
+        "company": "CESC Limited",
+        "headline": "Subsidiary accepts 215 MW round-the-clock renewable-power award for 25 years",
+        "published_at": "2026-12-01T19:30:54+05:30",
+        "what_changed": "Verified exchange filing: CESC subsidiary Purvah Green Power accepted a letter of award from fellow subsidiary Noida Power Company Limited for 215 MW of round-the-clock renewable-power supply over 25 years. The award followed a competitive process and e-reverse auction. CESC disclosed it as a related-party transaction between subsidiaries, conducted at arm's length and in the ordinary course of business.",
+        "why_it_matters": "Interpretation: the award supports the group's long-term renewable-power platform and contracted-capacity pipeline. Because both counterparties are CESC subsidiaries, the contract is an internal group arrangement rather than automatically incremental external consolidated revenue.",
+        "bias": "positive",
+        "confidence": "medium",
+        "risk": "The filing does not disclose the tariff, monetary contract value, supply commencement date or project-level economics; those details are needed to assess earnings and cash-flow contribution.",
+        "source": "CESC Regulation 30 filing to NSE/BSE, 1 December 2026 at 19:30:54 IST",
+        "url": "https://nsearchives.nseindia.com/corporate/CESC_01122026193054_1.pdf"
       }
     ]
   },
   "macro": [
     {
-      "name": "Nifty 50 and Sensex",
-      "value": "30 Nov close: Nifty 50 26,150.55 (+2.12%); Sensex 85,021.02 (+2.02%). Reuters 1 Dec 09:55 IST snapshot: Nifty 25,972.05 (-0.68%); Sensex 84,618.15 (-0.47%).",
-      "context": "Monday's close marked the strongest monthly gain in over six years for both benchmarks. Tuesday's Reuters snapshot showed a pullback, with 15 of 16 major sectors lower; small-caps were up 0.8% and mid-caps down 0.2%. Intraday levels are explicitly time-stamped and are not live 13:00 quotes.",
-      "source": "Reuters, 1 December 2026, 09:55 IST",
-      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+      "name": "Nifty 50, Sensex and market breadth",
+      "value": "1 December close: Nifty 50 25,893.25 (-0.98%); Sensex 84,483.08 (-0.63%). GIFT Nifty: 25,879 at 07:58 IST on 2 December.",
+      "context": "Fifteen of 16 major sectors declined on 1 December; autos fell 2.0%, financials 0.8% and IT 0.5%. Small-caps rose 0.8% and mid-caps fell 0.4%. The GIFT Nifty snapshot indicated a muted opening, not a guaranteed opening level for the cash index.",
+      "source": "Reuters, 1 December 2026 market close and 2 December 2026 pre-market report at 02:36 UTC",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-muted-start-higher-crude-us-yields-weigh-2026-12-02/"
     },
     {
-      "name": "FII/FPI and DII cash-market flows",
-      "value": "30 November provisional: FII/FPI net +₹6,305.37 crore; DII net -₹2,305.55 crore.",
-      "context": "Provisional cash-market figures reported for Monday 30 November. Interpretation: foreign buying exceeded domestic institutional selling on the day, but one session's flow does not determine the market trend.",
-      "source": "Pivoq, NSE provisional cash-market flow series, updated 1 December 2026",
-      "url": "https://pivoq.in/market/fii-dii"
-    },
-    {
-      "name": "India Q2 FY2026-27 GDP",
-      "value": "Real GDP growth 7.9% year-on-year; nominal GDP growth 12.5%; real GVA growth 7.8%.",
-      "context": "Official MoSPI estimates released 30 November at 16:00 IST. Real GDP for Q2 was estimated at ₹81.39 lakh crore. Growth was driven mainly by secondary and tertiary sectors. Interpretation: the stronger-than-expected print supports the domestic growth narrative but may influence RBI rate expectations.",
-      "source": "Ministry of Statistics and Programme Implementation / Press Information Bureau, 30 November 2026, 16:00 IST",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3"
+      "name": "FPI/FII and DII cash-market flows",
+      "value": "1 December provisional: FPI/FII net buying ₹604 crore; DII net selling ₹119 crore.",
+      "context": "Reuters cited provisional NSE data. Interpretation: foreign buying was positive on the day while domestic institutions were net sellers; one session is not a trend.",
+      "source": "Reuters, 2 December 2026, 02:36 UTC (08:06 IST), citing provisional NSE data",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-muted-start-higher-crude-us-yields-weigh-2026-12-02/"
     },
     {
       "name": "USD/INR",
-      "value": "Rupee opened around ₹92.04 per US dollar on 1 December versus previous close around ₹92.30.",
-      "context": "Opening levels reported by NDTV Profit at 09:18 IST. No later spot quote is asserted. Interpretation: a stronger opening rupee offers some near-term relief for importers, though crude and global dollar moves remain relevant.",
-      "source": "NDTV Profit, 1 December 2026, 09:18 IST",
-      "url": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-opens-120-points-lower-nifty-at-26-032-95-tech-mahindra-top-loser-12399626"
+      "value": "1 December close ₹92.50 per US dollar; expected 2 December opening range ₹92.55–₹92.60.",
+      "context": "Reuters reported the rupee had briefly reached 91.56 in the previous session before giving back gains. The RBI partially eased its FX-support measure by asking state-run oil refiners to source half their dollar needs from the market; the dollar index was near a 21-month high. The opening range is a trader expectation, not a live spot quote.",
+      "source": "Reuters, 2 December 2026, 02:46 UTC (08:16 IST)",
+      "url": "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/"
     },
     {
-      "name": "Brent crude",
-      "value": "About US$92 per barrel, up 1.8% in Reuters' 1 December morning snapshot.",
-      "context": "Brent rebounded after a roughly 19% decline in November. Reuters cited Middle East supply risks, including tanker attacks in the Strait of Hormuz and strikes on Saudi energy infrastructure. Interpretation: higher crude can pressure India's trade balance, inflation and oil-sensitive sectors.",
-      "source": "Reuters, 1 December 2026",
-      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+      "name": "Brent and WTI crude",
+      "value": "Brent US$94.93/bbl (+0.15%); WTI US$86.53/bbl (+0.14%) at 02:53 UTC on 2 December.",
+      "context": "Reuters linked the move to reported attacks on shipping in the Strait of Hormuz and improving oil demand. Sustained higher crude would raise India's import-cost and inflation risks.",
+      "source": "Reuters, 2 December 2026, 02:53 UTC (08:23 IST)",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
     },
     {
       "name": "RBI Monetary Policy Committee",
-      "value": "Meeting scheduled 2–4 December 2026; policy decision due Friday 4 December.",
-      "context": "Reuters reported economists expect a 25-basis-point rate increase. This is a survey expectation, not an RBI decision. Interpretation: rate-sensitive sectors may remain volatile into the announcement.",
-      "source": "Reuters, 1 December 2026",
-      "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/"
+      "value": "MPC meeting scheduled for 2–4 December 2026; decision due Friday, 4 December. Reuters economist poll expectation: a 25-basis-point increase.",
+      "context": "The 25-basis-point move is a poll expectation, not an RBI decision. Reuters also noted some analysts had called for a larger 50-basis-point increase amid price pressures. Rate-sensitive equities and bond yields may remain event-sensitive into Friday.",
+      "source": "Reuters, 2 December 2026, 02:36 UTC (08:06 IST)",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-muted-start-higher-crude-us-yields-weigh-2026-12-02/"
+    },
+    {
+      "name": "November 2026 GST collections",
+      "value": "Gross GST revenue ₹2,16,548 crore (+27.2% year on year); net GST revenue after refunds ₹1,77,682 crore (+16.8%).",
+      "context": "Official provisional GSTN data: gross domestic revenue rose 22.2% to ₹1,51,850 crore and import revenue rose 40.7% to ₹64,697 crore. Refunds increased 113.6% to ₹38,865 crore, explaining why net growth was slower than gross growth. April-November gross collections rose 14.8% to ₹16,94,115 crore.",
+      "source": "GST Network, official November 2026 gross and net collection statement, published 1 December 2026",
+      "url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf"
+    },
+    {
+      "name": "HSBC India Manufacturing PMI",
+      "value": "55.7 in November 2026, up from 54.7 in October; nine-month high.",
+      "context": "The reading remained above 50, indicating expansion. Reporting on the S&P Global survey said new orders grew at their fastest pace since February and output at its fastest pace in six months; input-cost inflation eased to an 11-month low. This is survey evidence, not an official industrial-production measure.",
+      "source": "Investing.com, 1 December 2026 (HSBC/S&P Global PMI release)",
+      "url": "https://www.investing.com/news/economic-indicators/india-manufacturing-pmi-hits-9month-high-of-557-in-november-93CH-5057478"
+    },
+    {
+      "name": "India Q2 FY2026-27 GDP",
+      "value": "Real GDP growth 7.9% year on year; nominal GDP growth 12.5%; real GVA growth 7.8%.",
+      "context": "Latest official MoSPI second-quarter estimate, released 30 November 2026. Real GDP was estimated at ₹81.39 lakh crore. This is the latest national-accounts baseline rather than a new 2 December release.",
+      "source": "MoSPI / Press Information Bureau, 30 November 2026, 16:00 IST",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3"
     }
   ],
   "no_material_updates": false
