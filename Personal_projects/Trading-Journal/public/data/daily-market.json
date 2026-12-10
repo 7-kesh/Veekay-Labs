@@ -1,107 +1,101 @@
 {
-  "updated_at": "2026-12-03T08:39:33+05:30",
-  "market_date": "2026-12-03",
-  "market_summary": "Indian equities extended their decline for a second session on 2 December 2026. The Nifty 50 closed at 25,670, down 223.25 points (-0.86%), and the Sensex at 83,630.69, down 852.39 points (-1.01%). All sectoral indices ended lower in the Moneycontrol session wrap; IT fell 2.2%, while oil & gas, FMCG, infrastructure, energy and consumer durables lost around 1% each. Mid-caps fell 1.2% and small-caps 0.4%. Provisional NSE cash-market data reported on 3 December showed 2 December net FII buying of ₹1,288.40 crore and DII buying of ₹2,268.03 crore. The rupee weakened 48 paise to ₹92.98 per US dollar. Brent remained above US$95/bbl amid West Asia shipping and geopolitical concerns. At 06:52 IST on 3 December, GIFT Nifty futures were at 25,908, a pre-open indication only; Asian markets were mixed-to-higher. The RBI MPC meeting is underway, with its policy decision due 4 December. Recorded watchlist cross-check: M&M and SBIN; no fresh material company-specific exchange disclosure for either was verified in this review. A separate operational update was identified for Madhya Bharat Agro Products: commercial production began at its 330,000-tonne-per-year Dhule DAP/NPK facility on 2 December, as reported from its NSE filing. Facts and interpretations are separated below; all intraday indications are time-stamped and are not live quotes.",
+  "updated_at": "2026-12-10T12:37:00+05:30",
+  "market_date": "2026-12-10",
+  "market_summary": "As of 12:37 IST on 10 December 2026. The latest reliable, time-stamped intraday benchmark snapshot located in this review was Reuters' 09:58 IST update: Nifty 50 25,878.80 (-0.33%) and Sensex 84,369.67 (-0.16%). The previous session (9 December) had closed at Nifty 25,963.35 (+0.11%) and Sensex 84,512.45 (+0.13%). At 09:58 IST, 11 of 16 major sectors were lower; IT fell 1.9% after an 8.8% four-session rebound, while small- and mid-cap indices were down 0.3% and 0.5%. The US Federal Reserve raised its policy range by 25 bps to 4.00%-4.25% and signalled further increases in 2027; Asian markets were mixed. Provisional cash-market flows for 9 December showed FII/FPI net buying of ₹3,412.23 crore and DII net selling of ₹654.44 crore. Brent was near US$89.77/bbl in the Reuters 04:15 GMT snapshot; the rupee was at ₹92.6675/US$ in Reuters' Thursday market report, versus ₹92.53 previous close. Portfolio cross-check: the uploaded equity statements and mutual-fund statement were used to review the recorded holdings for company-specific developments. HDFC Bank's post-close postal-ballot filing is the only material holding-specific disclosure verified in this pass; no other fresh material holding-specific filing or earnings update was confirmed. Personal account identifiers, quantities and portfolio values from the uploads are not reproduced here. The 10 December session was still in progress at the brief timestamp; intraday figures below are explicitly time-stamped, not closing values.",
   "global_cues": [
     {
-      "title": "Wall Street ended mixed as technology shares lagged",
-      "detail": "Fact: on 2 December the Dow rose 0.63%, while the S&P 500 fell 0.04% and Nasdaq Composite fell 0.45%; Nvidia shares declined 3%. Reuters linked the session to investor caution around AI-sector developments and awaited US labour-market data. Interpretation: the mixed close offers no broad risk-on confirmation for Asian equities.",
-      "source": "Reuters, 2 December 2026, 02:53 UTC (08:23 IST)",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+      "title": "Federal Reserve raises rates and signals further tightening in 2027",
+      "detail": "Fact: the FOMC unanimously raised the federal-funds target range by 25 basis points to 4.00%-4.25%. New projections indicated at least another 50 bps of increases in 2027, with eight of 18 officials seeing a third 25-bp increase. Interpretation: higher US yields and a firmer dollar can reduce the relative appeal of emerging-market equities; the market response may also depend on how much tightening was already priced in.",
+      "source": "Reuters, 10 December 2026, morning India coverage; market snapshot at 09:58 IST",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-open-marginally-lower-after-fed-rate-hike-2026-12-10/"
     },
     {
-      "title": "US Treasury yields rose ahead of the November jobs report",
-      "detail": "Fact: Reuters reported the US 2-year yield at 4.87% and 10-year yield at 5.08%; the ADP report showed private employment increased by 76,000 in November. The November US employment report was due Friday. Interpretation: firmer yields and uncertainty around the Federal Reserve path can weigh on rate-sensitive global risk appetite.",
-      "source": "Reuters, 2 December 2026, 02:53 UTC (08:23 IST)",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+      "title": "Asian equities were mixed after the Fed decision; US futures softened",
+      "detail": "Fact: Reuters reported MSCI Asia-Pacific ex-Japan up 0.8%, South Korea's KOSPI up 1.8% and Japan's Nikkei up 0.5%; S&P 500 e-mini futures were down 0.6%. Wall Street had dipped after the Fed decision but recovered into the close, with the S&P 500 ending flat and Nasdaq up 0.2%. Nvidia fell 0.5% in extended trading after its delayed 10-Q filing, while Broadcom rose 1.6% after an above-consensus revenue forecast. Interpretation: regional breadth was mixed, with AI-related risk sentiment still a swing factor for technology shares.",
+      "source": "Reuters, 10 December 2026, global markets wrap",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
     },
     {
-      "title": "Asian markets traded mostly higher but remained mixed early Thursday",
-      "detail": "Fact: as reported at the morning of 3 December, Japan's Nikkei 225 was up 0.6%, Shanghai Composite 0.4%, South Korea's KOSPI 1.09%, Hang Seng 0.13% and Singapore's FTSE 0.06%. Interpretation: the regional tone was mildly constructive but did not erase the prior US technology-sector weakness.",
-      "source": "Upstox, 3 December 2026, updated 07:33 IST",
-      "url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
+      "title": "Oil remained near US$90 as supply expectations capped prices",
+      "detail": "Fact: Brent was up 0.08% at US$89.77/bbl at 04:15 GMT on 10 December. Reuters cited expectations that supply growth could outpace demand and reported US crude inventories rose 2.4 million barrels to 424.6 million barrels in the week ended 4 December. Interpretation: softer crude is a potential relief for India's import bill and fuel-sensitive sectors, although geopolitical risks remain a source of volatility.",
+      "source": "Reuters, 10 December 2026, 04:15 GMT price snapshot",
+      "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
     },
     {
-      "title": "Brent crude held above US$95 per barrel amid West Asia supply concerns",
-      "detail": "Fact: Brent was quoted at US$95.50/bbl, down 0.29%, at 07:15 IST on 3 December, after a sharp two-day rise. Reuters had reported Brent at US$95.70/bbl on 2 December amid attacks on shipments through the Strait of Hormuz. Interpretation: elevated crude remains an adverse import-bill and inflation risk for India; these are dated snapshots, not live prices.",
-      "source": "Upstox, 3 December 2026, 07:33 IST; Reuters, 2 December 2026, 02:53 UTC",
-      "url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
-    },
-    {
-      "title": "GIFT Nifty indicated a higher opening, while the RBI policy decision remained ahead",
-      "detail": "Fact: GIFT Nifty December futures were at 25,908 at 06:52 IST on 3 December, according to Upstox; the article described this as implying a possible higher opening relative to the 25,670 cash close. The RBI MPC meeting runs 2–4 December, with the policy decision due Friday. Interpretation: the futures indication can change before the cash open and is not a forecast or confirmed market opening.",
-      "source": "Upstox, 3 December 2026, updated 07:33 IST",
-      "url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
+      "title": "Indian equity mutual-fund inflows fell sharply in November",
+      "detail": "Fact: AMFI data reported by Reuters showed net equity mutual-fund investments fell 79% month on month to ₹6,929 crore in November, the lowest since May 2023; large-cap funds recorded ₹3,521 crore of net withdrawals. SIP contributions were ₹31,965 crore, just below September's record. Interpretation: the data points to tactical profit-taking and weaker lump-sum flows after November's rally, while SIP activity remained comparatively resilient.",
+      "source": "Reuters, 10 December 2026",
+      "url": "https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/"
     }
   ],
   "sections": {
-    "intraday": [
-      {
-        "ticker": "MBAPL",
-        "company": "Madhya Bharat Agro Products Limited",
-        "headline": "Commercial production begins at 330,000-tonne-per-year Dhule DAP/NPK facility",
-        "published_at": "2026-12-03T03:50:00+05:30",
-        "what_changed": "The company commenced commercial production at its Dhule, Maharashtra DAP/NPK plant with stated annual capacity of 330,000 tonnes, effective 2 December 2026. A market disclosure report published on 3 December says the update was filed with NSE on 2 December. The report does not provide utilisation, output, project cost or expected financial contribution.",
-        "why_it_matters": "Interpretation: the start of commercial production removes a commissioning milestone and adds stated complex-fertiliser capacity. The earnings contribution cannot yet be assessed without utilisation, input-cost, sales and margin data.",
-        "bias": "positive",
-        "confidence": "medium",
-        "risk": "The accessible source is a report summarising the NSE filing rather than the primary filing PDF. No plant utilisation, offtake, economics or ramp-up schedule was disclosed in the report; treat this as an operational milestone, not a quantified earnings upgrade.",
-        "source": "Multibagg AI Research Desk, 3 December 2026, 03:50 IST, reporting the company's 2 December NSE filing",
-        "url": "https://www.multibagg.ai/market-pulse/articles/mbapl-dhule-dap-npk-production-cmx6owedu001p28mlixy5s422"
-      }
-    ],
+    "intraday": [],
     "swing": [],
-    "investing": []
+    "investing": [
+      {
+        "ticker": "HDFCBANK",
+        "company": "HDFC Bank Limited",
+        "headline": "Postal ballot seeks shareholder approval for two director re-appointments; e-voting opens 10 December",
+        "published_at": "2026-12-09T16:07:28+05:30",
+        "what_changed": "The bank's NSE filing dated 9 December enclosed a postal-ballot notice seeking approval to re-appoint V. Srinivasa Rangan as Whole-Time Director for one year from 23 November 2026, and Dr. Harsh Kumar Bhanwala as Independent Director for five years from 25 January 2027. Remote e-voting runs from 10 December 2026, 10:00 IST to 8 January 2027, 17:00 IST; the stated cut-off date is 4 December 2026.",
+        "why_it_matters": "Fact: this is a governance and shareholder-voting update, not a change to reported earnings or operating guidance. Interpretation: investors holding the stock may wish to note the voting window and proposed board appointments; the filing alone does not establish a near-term earnings catalyst.",
+        "bias": "neutral",
+        "confidence": "high",
+        "risk": "Shareholder approval remains pending. No new financial forecast, dividend, capital action or operating guidance was included in this notice.",
+        "source": "HDFC Bank NSE filing, dated 9 December 2026; filed/broadcast after the prior market close",
+        "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf"
+      }
+    ]
   },
   "macro": [
     {
       "name": "Nifty 50 and Sensex",
-      "value": "2 December close: Nifty 50 25,670.00 (-0.86%); Sensex 83,630.69 (-1.01%).",
-      "context": "The Nifty lost 223.25 points and Sensex 852.39 points. All sectoral indices closed lower; IT fell 2.2%, with oil & gas, FMCG, infrastructure, energy and consumer durables down around 1%. Mid-caps declined 1.2% and small-caps 0.4%.",
-      "source": "Moneycontrol, 2 December 2026, 20:12 IST",
-      "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-bears-tighten-grip-for-second-day-sensex-plunges-852-pts-nifty-below-25-700-14093852.html"
+      "value": "9 December close: Nifty 50 25,963.35 (+0.11%); Sensex 84,512.45 (+0.13%). 10 December 09:58 IST snapshot: Nifty 25,878.80 (-0.33%); Sensex 84,369.67 (-0.16%).",
+      "context": "The 10 December values are intraday observations, not closing prices. At 09:58 IST, 11 of 16 major sectors were lower; IT declined 1.9%, and small-/mid-cap indices fell 0.3%/0.5%.",
+      "source": "Reuters, 9 December 2026 close report and 10 December 2026 09:58 IST market update",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-open-marginally-lower-after-fed-rate-hike-2026-12-10/"
     },
     {
       "name": "FII/FPI and DII cash-market flows",
-      "value": "2 December provisional net flows: FII/FPI +₹1,288.40 crore; DII +₹2,268.03 crore.",
-      "context": "Upstox attributed the figures to provisional NSE data. Both institutional categories were reported as net buyers despite the benchmark decline. One session's provisional flow does not establish a trend.",
-      "source": "Upstox, 3 December 2026, updated 07:33 IST, citing provisional NSE data",
-      "url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
+      "value": "9 December provisional net flows: FII/FPI +₹3,412.23 crore; DII -₹654.44 crore.",
+      "context": "Both figures are provisional cash-market flows reported for 9 December. The prior session, 8 December, had seen FII/FPI net selling of ₹10,230.39 crore and DII net buying of ₹14,879.40 crore, underscoring day-to-day flow volatility.",
+      "source": "Financial Express, 9 December 2026, 19:49 IST, citing provisional institutional flow data",
+      "url": "https://www.financialexpress.com/market/fiis-net-buy-rs-3412-crore-diis-net-sell-rs-654-crore-ahead-of-us-feds-rate-decision-4405644/"
     },
     {
       "name": "USD/INR",
-      "value": "Rupee closed at ₹92.98 per US dollar on 2 December, down 48 paise from ₹92.50.",
-      "context": "The rupee weakened for a second consecutive session. A softer rupee can raise imported input costs and increase the domestic-currency burden of crude imports; no 3 December spot quote is asserted here.",
-      "source": "Moneycontrol, 2 December 2026, 20:12 IST",
-      "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-bears-tighten-grip-for-second-day-sensex-plunges-852-pts-nifty-below-25-700-14093852.html"
+      "value": "₹92.6675 per US dollar on 10 December, compared with previous-session close of ₹92.53.",
+      "context": "Reuters reported the rupee modestly weaker amid dollar demand from a large state-run lender. This is a reported market snapshot, not a guaranteed end-of-day fixing. A weaker rupee can raise the domestic cost of imported commodities and foreign-currency liabilities.",
+      "source": "Reuters, 10 December 2026, India currency market report",
+      "url": "https://www.reuters.com/world/india/rupee-buoyed-by-flows-retreat-us-yields-despite-hawkish-fed-2026-12-10/"
     },
     {
       "name": "Brent crude",
-      "value": "US$95.50 per barrel, down 0.29% at 07:15 IST on 3 December; Reuters reported US$95.70/bbl on 2 December.",
-      "context": "Prices remained above US$95 amid reported attacks on shipping through the Strait of Hormuz and wider West Asia supply concerns. Interpretation: sustained high crude is a macro headwind for India's trade balance, inflation and fuel-sensitive businesses.",
-      "source": "Upstox, 3 December 2026, updated 07:33 IST; Reuters, 2 December 2026, 02:53 UTC",
-      "url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
+      "value": "US$89.77 per barrel, up 0.08% at 04:15 GMT on 10 December 2026.",
+      "context": "Reuters attributed the subdued price to expectations of ample supply and rising US inventories, partly offset by Middle East risk. This dated benchmark snapshot is not a live quote.",
+      "source": "Reuters, 10 December 2026, 04:15 GMT",
+      "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
     },
     {
-      "name": "RBI Monetary Policy Committee",
-      "value": "Policy meeting scheduled for 2–4 December 2026; decision due 4 December.",
-      "context": "The meeting is underway as of this brief. The decision has not yet been announced; market expectations reported before the meeting are not an RBI commitment. Rate-sensitive shares and bond yields may remain event-sensitive.",
-      "source": "Reserve Bank of India, MPC meeting schedule; contemporaneous market coverage",
-      "url": "https://www.rbi.org.in/"
+      "name": "US Federal Reserve policy",
+      "value": "Target range raised 25 basis points to 4.00%-4.25% on 9 December US time.",
+      "context": "The decision was unanimous. Projections pointed to at least another 50 bps of tightening in 2027. Interpretation: the projected path may keep global yields and dollar sensitivity elevated; it is not a forecast of the RBI's next decision.",
+      "source": "Reuters, 10 December 2026",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
     },
     {
-      "name": "US private employment",
-      "value": "ADP estimated an increase of 76,000 private-sector jobs in November 2026.",
-      "context": "Reuters reported the ADP National Employment Report on 2 December. The official US employment report was expected Friday; ADP is a private-sector estimate and should not be treated as the official payroll count.",
-      "source": "Reuters, 2 December 2026, 02:53 UTC",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+      "name": "Indian equity mutual-fund flows",
+      "value": "November net equity-fund inflows ₹6,929 crore, down 79% month on month; SIP contributions ₹31,965 crore.",
+      "context": "AMFI data reported by Reuters showed large-cap funds had ₹3,521 crore net withdrawals. Reuters quoted fund managers describing the moderation as tactical rebalancing/profit-taking rather than a structural break in retail participation. This is relevant context for the uploaded portfolio's mix of large-, mid-, small-/micro-cap, flexi-cap and liquid schemes; it does not identify scheme-level flows.",
+      "source": "Reuters, 10 December 2026, citing AMFI data",
+      "url": "https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/"
     },
     {
-      "name": "GIFT Nifty pre-open indication",
-      "value": "December futures 25,908 at 06:52 IST on 3 December 2026.",
-      "context": "Upstox described the futures level as indicating a potential higher opening versus the Nifty cash close of 25,670. Futures are not the cash index and the snapshot may change before the 09:15 IST open.",
-      "source": "Upstox, 3 December 2026, updated 07:33 IST",
-      "url": "https://upstox.com/news/market-news/stocks/can-indian-markets-recover-after-2-day-selloff-gift-nifty-futures-hint-gap-up-open-on-dec-3-key-things-to-track/article-204362/"
+      "name": "Next Indian CPI release",
+      "value": "MoSPI release calendar schedules the November 2026 CPI release for 12 December 2026.",
+      "context": "As of this brief's 10 December timestamp, the next scheduled CPI release was still ahead. No November CPI outcome is asserted.",
+      "source": "MoSPI, Advance Release Calendar 2026-27, updated 25 May 2026",
+      "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf"
     }
   ],
   "no_material_updates": false
